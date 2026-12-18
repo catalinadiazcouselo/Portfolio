@@ -1,0 +1,1 @@
+{"name":"portfolio-catalina","version":"1.0.0","private":true,"scripts":{"vendor":"node scripts/vendor.cjs"},"dependencies":{"three":"0.170.0"}}
